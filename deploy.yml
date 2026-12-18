@@ -14,6 +14,8 @@ spec:
       labels:
         app: bank
     spec:
+      imagePullSecrets:          # <- add this block
+        - name: ecr-secret
       containers:
         - name: bank-container
           image: 376726737476.dkr.ecr.us-east-2.amazonaws.com/bodi:app
