@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: bank-container
-          image: 324908171224.dkr.ecr.us-east-1.amazonaws.com/bank:app
+          image: 376726737476.dkr.ecr.us-east-2.amazonaws.com/bodi:app
           ports:
             - containerPort: 80
           resources:
